@@ -1,0 +1,199 @@
+## =========================
+## Gradle / Build
+## =========================
+.gradle/
+build/
+**/build/
+bin/
+**/bin/
+target/
+out/
+classes/
+dist/
+**/dist/
+tmp/
+
+gradle-app.setting
+local.properties
+natives.zip
+
+## =========================
+## Java
+## =========================
+*.class
+*.war
+*.ear
+hs_err_pid*
+.attach_pid*
+
+## =========================
+## IDEs
+## =========================
+
+### IntelliJ / Android Studio
+.idea/
+*.iml
+*.ipr
+*.iws
+
+### Eclipse
+.classpath
+.project
+.settings/
+.metadata/
+.loadpath
+.externalToolBuilders/
+*.launch
+
+### NetBeans
+nbactions.xml
+nb-configuration.xml
+nbproject/private/
+nbbuild/
+nbdist/
+
+## =========================
+## Android
+## =========================
+android/gen/
+android/out/
+android/libs/armeabi-v7a/
+android/libs/arm64-v8a/
+android/libs/x86/
+android/libs/x86_64/
+
+gen/
+gen-external-apklibs/
+
+com_crashlytics_export_strings.xml
+/android-ndk-*
+
+## =========================
+## iOS / RoboVM
+## =========================
+robovm-build/
+ios/robovm-build/
+
+project.xcworkspace/
+xcuserdata/
+
+ios/xcode/*.xcodeproj/*
+!ios/xcode/*.xcodeproj/xcshareddata
+!ios/xcode/*.xcodeproj/project.pbxproj
+
+ios/xcode/native/
+xcode/native/
+
+ios/IOSLauncher.app
+ios/IOSLauncher.app.dSYM
+
+## =========================
+## GWT / TeaVM
+## =========================
+.gwt/
+.gwt-tmp/
+gwt-unitCache/
+war/
+html/war/
+html/gwt-unitCache/
+
+apt_generated/
+www-test/
+
+## =========================
+## OS Files
+## =========================
+.DS_Store
+.DS_STORE
+Thumbs.db
+desktop.ini
+
+## =========================
+## Temporary Files
+## =========================
+*.tmp
+*.bak
+*.swp
+.*.swp
+*~
+*.*#
+*#*#
+*.sdf
+*.userprefs
+
+## =========================
+## Native / Platform Outputs
+## =========================
+armeabi-v7a/
+arm64-v8a/
+
+linux32/
+linux64/
+
+windows32/
+windows64/
+
+macosx32/
+ios32/
+
+Debug/
+Release/
+
+x64/
+x86/
+x86_64/
+
+ipch/
+obj/
+
+## =========================
+## Binary Files
+## =========================
+*.a
+*.a.tvos
+*.dll
+*.dll.mdb
+
+## =========================
+## Kotlin
+## =========================
+.kotlin/
+
+## =========================
+## Assets / Generated
+## =========================
+assets/assets.txt
+
+tests/gdx-tests-android/assets/bitmapWrittenFont.fnt
+tests/gdx-tests-android/assets/bitmapWrittenFont.png
+
+tests/gdx-tests-android/libs
+
+## =========================
+## LibGDX
+## =========================
+libgdx-*.zip
+libgdx-*.zip.MD5
+
+gdx/libs
+
+backends/gdx-backend-jglfw/libs/
+backends/gdx-backend-robovm/libs/
+
+extensions/gdx-audio/libs/
+extensions/gdx-box2d/gdx-box2d/libs/
+extensions/gdx-bullet/libs/
+extensions/gdx-freetype/libs/
+extensions/gdx-image/libs/
+
+extensions/gdx-lwjgl3-angle/res
+extensions/gdx-lwjgl3-glfw-awt-macos/res/
+
+backends/gdx-backend-lwjgl3/libs/lwjgl*.jar
+
+backends/gdx-backend-robovm-metalangle/res/META-INF/robovm/ios/libs
+
+## =========================
+## GraalVM
+## =========================
+**/resource-config.json
